@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunshine Kindergarten - Where Learning Begins</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <button class="nav-toggle" id="navToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-popup" id="navPopup">
+      <button class="nav-popup__close" id="navClose">&times;</button>
+      <ul class="nav-popup__list">
+        <li><a href="index.html" class="nav-popup__link">Home</a></li>
+        <li><a href="about.html" class="nav-popup__link">About Us</a></li>
+        <li><a href="contact.html" class="nav-popup__link">Contact</a></li>
+        <li>
+          <a href="enrollment.html" class="nav-popup__link">Enrollment</a>
+        </li>
+      </ul>
+    </nav>
+
+    <header class="header" id="home">
+      <video autoplay muted loop class="header__video">
+        <source
+          src="https://videos.pexels.com/video-files/3962290/3962290-hd_1920_1080_30fps.mp4"
+          type="video/mp4"
+        />
+        <source
+          src="https://videos.pexels.com/video-files/3962290/3962290-hd_1280_720_30fps.mp4"
+          type="video/mp4"
+        />
+      </video>
+
+      <div class="header__overlay"></div>
+
+      <div class="header__content">
+        <h1 class="header__title">Sunshine Kindergarten</h1>
+        <p class="header__subtitle">" Where Every Child Learns to Shine "</p>
+        <button class="header__cta">Enroll Now</button>
+      </div>
+    </header>
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title">Welcome to Our School</h2>
+        <p class="section-subtitle">
+          A safe, loving, and nurturing environment for your child to grow
+        </p>
+
+        <div class="about__content">
+          <p class="about__text">
+            At Sunshine Kindergarten, we believe every child is unique and
+            special. Our dedicated team creates a warm, supportive learning
+            environment where children develop academically, socially, and
+            emotionally. We focus on fostering curiosity, creativity, and
+            confidence in each child.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">
+          Comprehensive care and education programs
+        </p>
+
+        <div class="services__grid">
+          <div class="service-card">
+            <div class="service-card__icon">👶</div>
+            <h3 class="service-card__title">Early Learning Program</h3>
+            <p class="service-card__description">
+              Foundation building through play-based learning, sensory
+              activities, and cognitive development.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">🎨</div>
+            <h3 class="service-card__title">Creative Arts & Music</h3>
+            <p class="service-card__description">
+              Express yourself through painting, music, dance, and creative
+              projects that build confidence.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">⚽</div>
+            <h3 class="service-card__title">Physical Development</h3>
+            <p class="service-card__description">
+              Outdoor play, sports, and motor skill activities in our safe,
+              well-equipped playground.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">📚</div>
+            <h3 class="service-card__title">Language & Literacy</h3>
+            <p class="service-card__description">
+              Reading stories, phonics, and language activities that spark a
+              love for learning.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">🤝</div>
+            <h3 class="service-card__title">Social Development</h3>
+            <p class="service-card__description">
+              Build friendships, learn cooperation, and develop emotional
+              intelligence through group activities.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-card__icon">🍎</div>
+            <h3 class="service-card__title">Nutrition & Care</h3>
+            <p class="service-card__description">
+              Healthy meals, snacks, and full-day care with trained, loving
+              caregivers.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Moments of Joy</h2>
+        <p class="section-subtitle">
+          A glimpse into our happy, learning community
+        </p>
+
+        <div class="gallery__grid">
+          <div class="gallery__item gallery__item--1">
+            <img
+              src="https://images.unsplash.com/photo-1596160482827-d1efc9dd3e2b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Children learning together"
+            />
+            <div class="gallery__overlay">
+              <span class="gallery__text">Learning Together</span>
+            </div>
+          </div>
+
+          <div class="gallery__item gallery__item--2">
+            <img
+              src="https://images.unsplash.com/photo-1503454537688-e6c6ff891b52?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Kids playing outdoors"
+            />
+            <div class="gallery__overlay">
+              <span class="gallery__text">Playing & Growing</span>
+            </div>
+          </div>
+
+          <div class="gallery__item gallery__item--3">
+            <img
+              src="https://images.unsplash.com/photo-1488521787991-ed7fe863ed9f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Creative activities"
+            />
+            <div class="gallery__overlay">
+              <span class="gallery__text">Creative Fun</span>
+            </div>
+          </div>
+
+          <div class="gallery__item gallery__item--4">
+            <img
+              src="https://images.unsplash.com/photo-1517457373614-b7152f800ff1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Group activities"
+            />
+            <div class="gallery__overlay">
+              <span class="gallery__text">Happy Smiles</span>
+            </div>
+          </div>
+
+          <div class="gallery__item gallery__item--5">
+            <img
+              src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Outdoor playtime"
+            />
+            <div class="gallery__overlay">
+              <span class="gallery__text">Outdoor Adventures</span>
+            </div>
+          </div>
+
+          <div class="gallery__item gallery__item--6">
+            <img
+              src="https://images.unsplash.com/photo-1482149884836-72efc47e0ac0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="Interactive learning"
+            />
+            <div class="gallery__overlay">
+              <span class="gallery__text">Interactive Learning</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="login-section">
+      <div class="container">
+        <div class="login-form__wrapper">
+          <h2 class="login-form__title">Parent Portal Login</h2>
+          <p class="login-form__subtitle">
+            Access your child's school updates and information
+          </p>
+
+          <form class="login-form" id="loginForm">
+            <div class="form-group">
+              <label for="email" class="form-group__label">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-group__input"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="password" class="form-group__label">Password</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                class="form-group__input"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+
+            <div class="form-group form-group--checkbox">
+              <input
+                type="checkbox"
+                id="remember"
+                name="remember"
+                class="form-group__checkbox"
+              />
+              <label for="remember" class="form-group__checkbox-label"
+                >Remember me</label
+              >
+            </div>
+
+            <button type="submit" class="form-group__submit">Login</button>
+
+            <div class="login-form__links">
+              <a href="#" class="login-form__link">Forgot Password?</a>
+              <span class="login-form__divider">•</span>
+              <a href="#" class="login-form__link">Create Account</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__section">
+            <h3 class="footer__heading">Sunshine Kindergarten</h3>
+            <p class="footer__text">
+              Where every child learns to shine bright!
+            </p>
+          </div>
+
+          <div class="footer__section">
+            <h3 class="footer__heading">Contact Info</h3>
+            <p class="footer__text">
+              <i class="fas fa-map-marker-alt"></i> 123 Happy Lane, Joyful City,
+              JC 12345
+            </p>
+            <p class="footer__text">
+              <i class="fas fa-phone"></i> (555) 123-4567
+            </p>
+            <p class="footer__text">
+              <i class="fas fa-envelope"></i> info@sunshinekindergarten.edu
+            </p>
+          </div>
+
+          <div class="footer__section">
+            <h3 class="footer__heading">Follow Us</h3>
+            <div class="footer__social">
+              <a href="#" class="footer__social-link" title="Facebook"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="footer__social-link" title="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="footer__social-link" title="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>
+            &copy; 2024 Sunshine Kindergarten. All rights reserved. |
+            <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

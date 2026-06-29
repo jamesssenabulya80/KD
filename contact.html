@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Sunshine Kindergarten</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    
+    <button class="nav-toggle" id="navToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    
+    <nav class="nav-popup" id="navPopup">
+      <button class="nav-popup__close" id="navClose">&times;</button>
+      <ul class="nav-popup__list">
+        <li><a href="index.html" class="nav-popup__link">Home</a></li>
+        <li><a href="about.html" class="nav-popup__link">About Us</a></li>
+        <li><a href="contact.html" class="nav-popup__link">Contact</a></li>
+        <li><a href="enrollment.html" class="nav-popup__link">Enrollment</a></li>
+      </ul>
+    </nav>
+
+    
+    <header class="page-header">
+      <div class="page-header__overlay"></div>
+      <div class="page-header__content">
+        <h1 class="page-header__title">Get In Touch</h1>
+        <p class="page-header__subtitle">We'd Love to Hear From You</p>
+      </div>
+    </header>
+
+    
+    <main class="main">
+      <div class="container">
+        
+        <section class="contact-info">
+          <h2 class="section-title">Contact Information</h2>
+          <p class="section-subtitle">Reach out to us today</p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card__icon">📍</div>
+              <h3 class="contact-card__title">Visit Us</h3>
+              <p class="contact-card__text">
+                123 Happy Lane<br>
+                Joyful City, JC 12345<br>
+                United States
+              </p>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">📞</div>
+              <h3 class="contact-card__title">Call Us</h3>
+              <p class="contact-card__text">
+                Main: (555) 123-4567<br>
+                Admissions: (555) 123-4568<br>
+                Available 8:00 AM - 5:00 PM
+              </p>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">📧</div>
+              <h3 class="contact-card__title">Email Us</h3>
+              <p class="contact-card__text">
+                General: info@sunshinekindergarten.edu<br>
+                Admissions: admissions@sunshinekindergarten.edu<br>
+                Support: support@sunshinekindergarten.edu
+              </p>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card__icon">🕐</div>
+              <h3 class="contact-card__title">Hours</h3>
+              <p class="contact-card__text">
+                Monday - Friday: 7:00 AM - 6:00 PM<br>
+                Saturday: By Appointment<br>
+                Closed on Sundays & Holidays
+              </p>
+            </div>
+          </div>
+        </section>
+
+        
+        <section class="contact-form-section">
+          <h2 class="section-title">Send Us a Message</h2>
+          <p class="section-subtitle">We'll respond within 24 hours</p>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-group__label">Full Name *</label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name" 
+                  class="form-group__input" 
+                  placeholder="Your name"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-group__label">Email Address *</label>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email" 
+                  class="form-group__input" 
+                  placeholder="your@email.com"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone" class="form-group__label">Phone Number</label>
+                <input 
+                  type="tel" 
+                  id="phone" 
+                  name="phone" 
+                  class="form-group__input" 
+                  placeholder="(555) 123-4567"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-group__label">Subject *</label>
+                <input 
+                  type="text" 
+                  id="subject" 
+                  name="subject" 
+                  class="form-group__input" 
+                  placeholder="How can we help?"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-group__label">Message *</label>
+              <textarea 
+                id="message" 
+                name="message" 
+                class="form-group__textarea" 
+                placeholder="Tell us more about your inquiry..."
+                rows="6"
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="form-group__submit contact-form__submit">Send Message</button>
+          </form>
+        </section>
+
+        
+        <section class="map-section">
+          <h2 class="section-title">Find Us On The Map</h2>
+          <div class="map-placeholder">
+            <p>📍 Located in the heart of Joyful City</p>
+            <p>Easily accessible with ample parking available</p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__section">
+            <h3 class="footer__heading">Sunshine Kindergarten</h3>
+            <p class="footer__text">Where every child learns to shine bright!</p>
+          </div>
+
+          <div class="footer__section">
+            <h3 class="footer__heading">Contact Info</h3>
+            <p class="footer__text">
+              <i class="fas fa-map-marker-alt"></i> 123 Happy Lane, Joyful City, JC 12345
+            </p>
+            <p class="footer__text">
+              <i class="fas fa-phone"></i> (555) 123-4567
+            </p>
+            <p class="footer__text">
+              <i class="fas fa-envelope"></i> info@sunshinekindergarten.edu
+            </p>
+          </div>
+
+          <div class="footer__section">
+            <h3 class="footer__heading">Follow Us</h3>
+            <div class="footer__social">
+              <a href="#" class="footer__social-link" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="footer__social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="footer__social-link" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <p>&copy; 2024 Sunshine Kindergarten. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
